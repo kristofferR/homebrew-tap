@@ -3,11 +3,11 @@ cask "chatpane" do
   os macos: "mac", linux: "lin"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "3.5.0"
-  sha256 arm:          "24c630e514e625457b18528acf42ecf37274ee544e58f3f5f31edf7cf80ca6e1",
-         intel:        "b938941017fdb9bb2f088fe76f9d78002518d6fa1d4cb647bf8259c78dcc2340",
-         arm64_linux:  "189621ecdde310c7d9e46612aa6a420ecbba92cd388de523163b54953b04b772",
-         x86_64_linux: "b861348c11262ed8bae35c065b4adeb3cef749d363b8554c80700389b32da132"
+  version "3.6.0"
+  sha256 arm:          "a33643884bf655823d65857da2b13f8ccb8d934e483b6703e7b7ddc1e57a1d87",
+         intel:        "aa15c5674acdfb8aecc4e603557a50ba546a056a9bea88b10030d43fc7aa72db",
+         arm64_linux:  "40de5afaf3d0ca536ef9071cfcd4cf11d2756dbd85a38ddb069fcb430c6abad9",
+         x86_64_linux: "f080f832eb468d5478e7182d36e87941a9be7033779743ba2024a026c4df565f"
 
   on_macos do
     app "Chatpane.app"
